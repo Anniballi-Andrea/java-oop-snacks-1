@@ -17,4 +17,9 @@ public class Studente {
         return this.name + " " + this.surname + "," + this.age + " anni";
     }
 
+    public void setStudente(String name, String surname, int age) {
+        this.name = name;
+        this.surname = surname;
+        this.age = age;
+    }
 }
